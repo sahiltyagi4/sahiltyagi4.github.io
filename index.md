@@ -11,7 +11,7 @@ title: <span class="site-title">Dr. Sahil Tyagi</span>
 
 > Prior to graduate school, I held various software engineering, big data and data science roles in the industry. 
 
-> [<u>Curriculum vitae</u>](https://drive.google.com/file/d/1pKgKoDMeq2bWP1uHzc-BiSOcYB3ly7v5/view?usp=sharing) [last updated 12/2025].
+<!--> [<u>Curriculum vitae</u>](https://drive.google.com/file/d/1pKgKoDMeq2bWP1uHzc-BiSOcYB3ly7v5/view?usp=sharing) [last updated 12/2025].-->
 
 > Happy to connect and collaborate. I can be reached at [[<u>email</u>]](mailto:tyagis@ornl.gov).
 
