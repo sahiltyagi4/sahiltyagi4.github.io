@@ -9,9 +9,7 @@ title: <span class="site-title">Dr. Sahil Tyagi</span>
 
 > I obtained my bachelors in Electrical engineering, masters and doctorate in _Intelligent Systems Engineering [[<u>ISE</u>]](https://engineering.indiana.edu/index.html)_. During my Ph.D. studies, I was advised by _Prof. Martin Swany [[<u>profile</u>]](https://luddy.indiana.edu/contact/profile/?profile_id=307)_ in the _Luddy School of Informatics, Computing and Engineering [[<u>link</u>]](https://luddy.indiana.edu/)_ at _Indiana University Bloomington [[<u>IUB</u>]](https://www.iu.edu/index.html)_. There, I worked at the intersection of deep learning, distributed systems and systems for ML/ML for systems. My thesis focused on developing efficient computation and communication models to scale artificial neural networks across edge, cloud and high-performance computing (HPC) environments.<!--Currently, I'm working on topics like distributed training, federated learning, model compression, communication protocols optimized for deep learning, stream processing and differential privacy. --> My research has been published and presented at leading conference venues and research groups.
 
-> Prior to graduate school, I held various software engineering, big data and data science roles in the industry. 
-
-<!--> [<u>Curriculum vitae</u>](https://drive.google.com/file/d/1pKgKoDMeq2bWP1uHzc-BiSOcYB3ly7v5/view?usp=sharing) [last updated 12/2025].-->
+> Prior to graduate school, I held software, big data and data science roles in multiple startups.
 
 > Happy to connect and collaborate. I can be reached at [[<u>email</u>]](mailto:tyagis@ornl.gov).
 
