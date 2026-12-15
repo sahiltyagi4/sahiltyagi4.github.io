@@ -113,8 +113,9 @@ body.dark-mode .news-window { background: #2e1915; }
 > ## Publications {#publications}
 
 > - **Preprints**
-	> 1. <u>Tyagi, S.</u> An Overview of Computational and Communication Mechanisms for Scalable AI Systems (2025) [[<u>pdf</u>]](files/compute_comm_overview.pdf).
-	> 1. <u>Tyagi, S.</u> On Using Large-Batches in Federated Learning (2025) [[<u>pdf</u>]](files/largebatch_FL.pdf).<br/>
+	> 1. Cozma, A., <u>Tyagi, S.</u>, Wang, F. & Qi, H. Governing Cross-Institutional Knowledge Exchange for Federated Agent Systems.
+	> 1. <u>Tyagi, S.</u> On Using Large-Batches in Federated Learning (2025) [[<u>pdf</u>]](files/largebatch_FL.pdf).
+	> 1. <u>Tyagi, S.</u> An Overview of Computational and Communication Mechanisms for Scalable AI Systems (2025) [[<u>pdf</u>]](files/compute_comm_overview.pdf).<br/>
 
 > - **Posters**
 	> 1. <u>Tyagi, S.</u>, & Wang, F. OmniFed: Towards Configurable Cross-Silo Federated Learning. 2026 The Future of Computing, Collaboration Catalyst, ORNL.
