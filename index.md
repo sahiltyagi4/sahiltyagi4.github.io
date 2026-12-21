@@ -50,7 +50,7 @@ body.dark-mode .news-window { background: #2e1915; }
 <!-- "markdown=1" lets kramdown render inner markdown -->
 <div class="news-window" markdown="1">
 
-- **12/2026** - Paper _BASSEL: Bucket-Aware Sparse Encryption for Secure and Private Learning_ accepted to IEEE International Parallel & Distributed Processing Symposium (IPDPS).
+- **12/2026** - Paper _BASSEL: Bucket-Aware Sparse Encryption for Secure and Private Learning_ accepted to 41st IEEE International Parallel & Distributed Processing Symposium (IPDPS).
 
 - **11/2026** - Attended _SC26 [[<u>link</u>]](https://sc26.supercomputing.org/)_ in Chicago from November 15-20.
 
