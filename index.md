@@ -130,7 +130,7 @@ body.dark-mode .news-window { background: #2e1915; }
 	> 1. <u>Tyagi, S.</u><sup>*</sup>, Cozma, A.<sup>*</sup>, Kotevska, O., & Wang, F. OmniFed: A Modular Framework for Configurable Federated Learning from Edge to HPC. 2025 Workshop on Extreme Heterogeneity and AI Convergence in HPC at the International Conference for High Performance Computing, Networking, Storage and Analysis (**SC'25 workshops**). [\* Equal contribution] [[<u>pdf</u>]](files/omnifed_sc25.pdf).<br/>
 
 > - **Conferences**
-	> 1. <u>Tyagi, S.</u>, Albahar, H., Gounley. J., Butt R. A., & Wang, F. BASSEL: Bucket-Aware Sparse Encryption for Secure and Private Learning. IEEE International Parallel & Distributed Processing Symposium (**IPDPS '27**), *(Accpt. rate 17%)*.
+	> 1. <u>Tyagi, S.</u>, Albahar, H., Gounley. J., Butt R. A., & Wang, F. BASSEL: Bucket-Aware Sparse Encryption for Secure and Private Learning. 2027 IEEE International Parallel & Distributed Processing Symposium (**IPDPS '27**), *(Accpt. rate 17%)*.
 	> 1. <u>Tyagi, S.</u>, & Wang, F. Tula: Optimizing Time, Cost, and Generalization in Distributed Large-Batch Training. IEEE/ACM SIGHPC 26th International Symposium on Cluster, Cloud and Internet Computing (**CCGrid '26**), 231-242 *(Accpt. rate 25%)* [[<u>pdf</u>]](files/tula.pdf).
 	> 1. <u>Tyagi, S.</u>, & Swany, M. Flexible Communication for Optimal Distributed Learning over Unpredictable Networks. 2023 IEEE International Conference on Big Data (**BigData '23**), 925-935 *(Accpt. rate 17.5%)* [[<u>pdf</u>]](files/adopt.pdf).
 	> 1. <u>Tyagi, S.</u>, & Swany, M. Accelerating Distributed ML Training via Selective Synchronization. 2023 IEEE International Conference on Cluster Computing (**CLUSTER '23**), 1-12 *(Accpt. rate 25%)* [[<u>pdf</u>]](files/selsync.pdf).
