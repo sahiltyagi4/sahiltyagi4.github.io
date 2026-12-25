@@ -152,7 +152,7 @@ body.dark-mode .news-window { background: #494947; }
 
 ---
 
-> ## Distinctions {#awards}
+> ## Recognition {#awards}
 - *NSF Student Grant*: To present research at IEEE CLUSTER 2023, Santa Fe, New Mexico.
 - *Luddy Dean’s Graduate Student Award*: In Fall 2023 for outstanding research.
 - *NSF Travel Award*: To present research at IEEE/ACM CCGrid 2023, Bengaluru, India.
