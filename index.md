@@ -66,7 +66,7 @@ body.dark-mode .news-window { background: #494947; }
 
 - **09/2025** — Serving on program committee of the _40th IEEE International Parallel & Distributed Processing Symposium_ ([IPDPS'26](https://www.ipdps.org/)).
 
-- **09/2025** — *OmniFed: A Modular Framework for Configurable Federated Learning from Edge to HPC* accepted at the _Extreme Heterogeneity and AI Convergence in HPC_ workshop at [SC'25](https://sc25.supercomputing.org/).
+- **09/2025** — *OmniFed: A Modular Framework for Configurable Federated Learning from Edge to HPC* accepted at the _Extreme Heterogeneity and AI Convergence in HPC_ workshop ([link](https://exhetai.github.io/exhetai25/)) at [SC'25](https://sc25.supercomputing.org/).
 
 - **09/2025** — Presented our modular federated learning framework *OmniFed* as a poster at the _ORNL Software and Data Expo_ ([OSDX'25](https://softwaredataexpo.ornl.gov/)).
 
