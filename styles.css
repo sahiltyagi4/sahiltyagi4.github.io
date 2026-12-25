@@ -39,6 +39,10 @@ body.dark-mode {
   list-style-type: square;
 }
 
+.page-content ul ul {
+  list-style-type: circle;
+}
+
 button {
   padding: 10px 20px;
   font-size: 20px;
