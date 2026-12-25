@@ -5,13 +5,13 @@ title: <span class="site-title">Dr. Sahil Tyagi</span>
 
 > ## About
 
-> Hello! I'm a postdoc in the _National Center for Computational Sciences ([NCCS](https://nccs.ornl.gov/))_ at _Oak Ridge National Laboratory ([ORNL](https://www.ornl.gov/))_. My current work encompasses scalable ML/AI and federated learning. I'm also involved in the DoE-directed (US Department of Energy) _Genesis Mission_ effort ([link1](https://genesis.energy.gov/), [link2](https://www.whitehouse.gov/presidential-actions/2025/11/launching-the-genesis-mission/)).
+> Hello! I'm a postdoc in the _National Center for Computational Sciences_ ([NCCS](https://nccs.ornl.gov/)) at _Oak Ridge National Laboratory_ ([ORNL](https://www.ornl.gov/)). My current work encompasses scalable ML/AI and federated learning. I'm also involved in the US DoE (Department of Energy) directed _Genesis Mission_ ([link1](https://genesis.energy.gov/), [link2](https://www.whitehouse.gov/presidential-actions/2025/11/launching-the-genesis-mission/)).
 
-> I obtained my bachelors in Electrical engineering, masters and doctorate in _Intelligent Systems Engineering ([ISE](https://engineering.indiana.edu/index.html))_. During my Ph.D. studies, I was advised by _Prof. Martin Swany ([link](https://luddy.indiana.edu/contact/profile/?profile_id=307))_ in the _Luddy School of Informatics, Computing and Engineering ([link](https://luddy.indiana.edu/))_ at _Indiana University Bloomington ([IUB](https://www.iu.edu/index.html))_. There, I worked at the intersection of deep learning, distributed systems and systems for ML/ML for systems. My thesis focused on developing efficient computation and communication models to scale artificial neural networks across edge, cloud and high-performance computing (HPC) environments.<!--Currently, I'm working on topics like distributed training, federated learning, model compression, communication protocols optimized for deep learning, stream processing and differential privacy. --> My research has been published and presented at leading conference venues and research groups.
+> I obtained my bachelors in Electrical engineering, masters and doctorate in _Intelligent Systems Engineering_ ([ISE](https://engineering.indiana.edu/index.html)). During my Ph.D. studies, I was advised by _Prof. Martin Swany_ ([link](https://luddy.indiana.edu/contact/profile/?profile_id=307)) in the _Luddy School of Informatics, Computing and Engineering_ ([link](https://luddy.indiana.edu/)) at _Indiana University Bloomington_ ([IUB](https://www.iu.edu/index.html)). There, I worked at the intersection of deep learning, distributed systems and systems for ML/ML for systems. My thesis focused on developing efficient computation and communication models to scale artificial neural networks across edge, cloud and high-performance computing (HPC) environments. My research has been published and presented at leading conference venues and research groups.
 
 > Prior to graduate school, I held software, big data and data science roles in multiple startups.
 
-> Happy to connect and collaborate. I can be reached at [[email](mailto:tyagis@ornl.gov)].
+> Happy to connect and collaborate. I can be reached at [[email]](mailto:tyagis@ornl.gov).
 
 ---
 
@@ -62,7 +62,7 @@ body.dark-mode .news-window { background: #2e1915; }
 
 - **12/2025** - Serving on the TPC at the _2026 International Conference for High Performance Computing, Networking, Storage and Analysis_, under _Data Analytics, Visualization and Storage_ track ([SC'26](https://sc26.supercomputing.org/community-engagement/planning-committee/)).
 
-- **11/2025** - Attending _Supercomputing 2025_ ([SC25](https://sc25.supercomputing.org/)) in St. Louis, MO to present my _OmniFed_ work and talk about all things federated learning, privacy and agentic workflows! Please feel free to connect! [[pdf]](files/omnifed_sc25_talk.pdf)
+- **11/2025** - Attending _Supercomputing 2025_ ([SC25](https://sc25.supercomputing.org/)) in St. Louis, MO to present my _OmniFed_ work and talk about all things federated learning, privacy and agentic workflows! Please feel free to connect! [[pdf]](files/omnifed_sc25_talk.pdf).
 
 - **09/2025** — Serving on program committee of the _40th IEEE International Parallel & Distributed Processing Symposium_ ([IPDPS'26](https://www.ipdps.org/)).
 
