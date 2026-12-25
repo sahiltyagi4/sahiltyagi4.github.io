@@ -36,7 +36,7 @@ body.dark-mode {
 }
 
 .page-content ul {
-  list-style-type: square;
+  list-style-type: "◆ ";
 }
 
 button {
