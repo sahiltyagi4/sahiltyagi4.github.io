@@ -35,6 +35,10 @@ body.dark-mode {
   overflow-wrap: break-word;
 }
 
+.page-content ul {
+  list-style-type: square;
+}
+
 button {
   padding: 10px 20px;
   font-size: 20px;
