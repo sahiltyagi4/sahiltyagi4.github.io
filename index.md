@@ -52,7 +52,7 @@ body.dark-mode .news-window { background: #494947; }
 
 - **12/2026** - Paper _BASSEL: Bucket-Aware Sparse Encryption for Secure and Private Learning_ accepted to _41st IEEE International Parallel & Distributed Processing Symposium_ ([IPDPS'27](https://www.ipdps.org/)).
 
-- **11/2026** - Attended _Supercomputing 2026_ ([SC26](https://sc26.supercomputing.org/)) in Chicago from November 15-20.
+- **11/2026** - Attended _Supercomputing 2026_ ([SC'26](https://sc26.supercomputing.org/)) in Chicago from November 15-20.
 
 - **09/2026** - Organized the _3rd Workshop on Federated and Privacy-Preserving AI for HPC_ ([FPAI-HPC’26](https://hpcfl.github.io/Cluster26/)) in conjunction with _IEEE CLUSTER'26_ ([link](https://clustercomp.org/2026/)) in Alexandria, VA.
 
