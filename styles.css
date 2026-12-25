@@ -1,9 +1,11 @@
 :root {
   --bg-color-light: #fffbf7;
+  --side-color-light: #d6dbdf;
   --text-color-light: #3b2f2f;
   --link-color: #ae001a;
 
   --bg-color-dark: #3b3a39;
+  --side-color-dark: #1f1f1e;
   --text-color-dark: #ffffff;
 }
 
@@ -11,15 +13,43 @@ body {
   margin: 0;
   padding: 0;
   font-family: "Apple Symbols", sans-serif;
-  background-color: var(--bg-color-light);
+  background-color: var(--side-color-light);
   color: var(--text-color-light);
   transition: background-color 0.3s, color 0.3s;
 }
 
 body.dark-mode {
-  background-color: var(--bg-color-dark);
+  background-color: var(--side-color-dark);
   color: var(--text-color-dark);
   --link-color: #ff5252;
+}
+
+/* Centered page panel, with the side color showing on both sides */
+.wrapper {
+  max-width: 1140px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  background-color: var(--bg-color-light);
+  transition: background-color 0.3s;
+}
+
+body.dark-mode .wrapper {
+  background-color: var(--bg-color-dark);
+}
+
+.wrapper .container {
+  width: 90%;
+}
+
+.wrapper .social-links {
+  padding-left: 5%;
+  padding-right: 5%;
+}
+
+/* Flag counter below the panel */
+body > a {
+  display: block;
+  text-align: center;
 }
 
 .container {
@@ -28,8 +58,8 @@ body.dark-mode {
 }
 
 .page-content {
-  padding-left: 10%;
-  padding-right: 10%;
+  padding-left: 5%;
+  padding-right: 5%;
   box-sizing: border-box;
   width: 100%;
   overflow-wrap: break-word;
