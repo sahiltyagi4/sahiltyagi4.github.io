@@ -37,7 +37,7 @@ title: <span class="site-title">Dr. Sahil Tyagi</span>
   padding: 0.6rem 1rem;
   border-left: 4px solid #e6e6e6;
   border-right: 4px solid #e6e6e6;
-  background: #ffefdd;
+  background: #fff6ec;
   overflow-wrap: anywhere;    /* prevent insanely long single-line text */
   margin-left: 60px;
   margin-right: 40px;
