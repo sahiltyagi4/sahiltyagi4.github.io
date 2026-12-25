@@ -50,19 +50,19 @@ body.dark-mode .news-window { background: #494947; }
 <!-- "markdown=1" lets kramdown render inner markdown -->
 <div class="news-window" markdown="1">
 
-- **12/2026** - Paper _BASSEL: Bucket-Aware Sparse Encryption for Secure and Private Learning_ accepted to _41st IEEE International Parallel & Distributed Processing Symposium (IPDPS)_.
+- **12/2026** - Paper _BASSEL: Bucket-Aware Sparse Encryption for Secure and Private Learning_ accepted to _41st IEEE International Parallel & Distributed Processing Symposium_ ([IPDPS'27](https://www.ipdps.org/)).
 
 - **11/2026** - Attended _Supercomputing 2026_ ([SC26](https://sc26.supercomputing.org/)) in Chicago from November 15-20.
 
-- **09/2026** - Organized the _3rd Workshop on Federated and Privacy-Preserving AI for HPC_ ([FPAI-HPC’26](https://hpcfl.github.io/Cluster26/)) in conjunction with _IEEE CLUSTER'26 ([link](https://clustercomp.org/2026/))_ on September 22, 2026 in Alexandria, VA.
+- **09/2026** - Organized the _3rd Workshop on Federated and Privacy-Preserving AI for HPC_ ([FPAI-HPC’26](https://hpcfl.github.io/Cluster26/)) in conjunction with _IEEE CLUSTER'26_ ([link](https://clustercomp.org/2026/)) in Alexandria, VA.
 
-- **06/2026** - Attended the _2026 Trillion Parameter Consortium_ ([TPC26](https://tpc26.org/)) in Baltimore, MD to showcase my work on cross-facility federated learning ([link](https://www.linkedin.com/posts/share-7467908723143757824-XKcJ/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAl445kBd7ZWXOPv2bu_TLj8ZOqaQ2ci_mY)).
+- **06/2026** - Attended the _2026 Trillion Parameter Consortium_ ([TPC'26](https://tpc26.org/)) in Baltimore, MD to showcase my work on cross-facility federated learning ([link](https://www.linkedin.com/posts/share-7467908723143757824-XKcJ/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAl445kBd7ZWXOPv2bu_TLj8ZOqaQ2ci_mY)).
 
 - **02/2026** - _Tula: Optimizing Performance, Cost and Generalization in Large-Batch Training_ accepted to _IEEE/ACM 26th International Symposium on Cluster, Cloud and Internet Computing_ ([CCGrid'26](https://ccgrid2026.cdms.westernsydney.edu.au/)).
 
 - **12/2025** - Serving on the TPC at the _2026 International Conference for High Performance Computing, Networking, Storage and Analysis_, under _Data Analytics, Visualization and Storage_ track ([SC'26](https://sc26.supercomputing.org/community-engagement/planning-committee/)).
 
-- **11/2025** - Attending _Supercomputing 2025_ ([SC25](https://sc25.supercomputing.org/)) in St. Louis, MO to present my _OmniFed_ work and talk about all things federated learning, privacy and agentic workflows! Please feel free to connect! [[pdf]](files/omnifed_sc25_talk.pdf).
+- **11/2025** - Attending _Supercomputing 2025_ ([SC'25](https://sc25.supercomputing.org/)) in St. Louis, MO to present my _OmniFed_ work and talk about all things federated learning, privacy and agentic workflows! Please feel free to connect! [[pdf]](files/omnifed_sc25_talk.pdf).
 
 - **09/2025** — Serving on program committee of the _40th IEEE International Parallel & Distributed Processing Symposium_ ([IPDPS'26](https://www.ipdps.org/)).
 
@@ -72,7 +72,7 @@ body.dark-mode .news-window { background: #494947; }
 
 - **08/2025** — Presented my ongoing project at the _Federated and Collaborative Learning for Exascale Science and Security Workshop_, ORNL, Oak Ridge, USA.
 
-- **08/2025** — Attended the _2025 Trillion Parameter Consortium_ ([TPC25](https://tpc25.org/)) at San Diego, California, USA.
+- **08/2025** — Attended the _2025 Trillion Parameter Consortium_ ([TPC'25](https://tpc25.org/)) at San Diego, California, USA.
 
 - **07/2025** — Serving on the Artifact Evaluation Board (AEB) of the _Journal of Systems Research_ ([JSys](https://www.jsys.org/)) for academic year 2025-26.
 
@@ -112,42 +112,42 @@ body.dark-mode .news-window { background: #494947; }
 > ## Publications {#publications}
 
 > - **Preprints**
-	> 1. Cozma, A., <u>Tyagi, S.</u>, Wang, F. & Qi, H. Governing Cross-Institutional Knowledge Exchange for Federated Agent Systems.
-	> 1. <u>Tyagi, S.</u> On Using Large-Batches in Federated Learning (2025) [[pdf]](files/largebatch_FL.pdf).
-	> 1. <u>Tyagi, S.</u> An Overview of Computational and Communication Mechanisms for Scalable AI Systems (2025) [[pdf]](files/compute_comm_overview.pdf).<br/>
+	> 1. Cozma, A., _**Tyagi, S.**_, Wang, F. & Qi, H. Governing Cross-Institutional Knowledge Exchange for Federated Agent Systems.
+	> 1. _**Tyagi, S.**_ On Using Large-Batches in Federated Learning (2025) [[pdf]](files/largebatch_FL.pdf).
+	> 1. _**Tyagi, S.**_ An Overview of Computational and Communication Mechanisms for Scalable AI Systems (2025) [[pdf]](files/compute_comm_overview.pdf).<br/>
 
 > - **Posters**
-	> 1. <u>Tyagi, S.</u>, & Wang, F. OmniFed: Towards Configurable Cross-Silo Federated Learning. 2026 The Future of Computing, Collaboration Catalyst, ORNL.
-	> 1. <u>Tyagi, S.</u>, Cozma, A., Kotevska, O., & Wang, F. OmniFed: A Modular Framework for Configurable Federated Learning from Edge to HPC. 2025 ORNL Software and Data Expo (**OSDX '25**) [[pdf]](files/omnifed_osdx_final.pdf).
-	> 1. <u>Tyagi, S.</u>, & Swany, M. Accelerating Distributed ML Training via Selective Synchronization (Poster Abstract). 2023 IEEE International Conference on Cluster Computing Workshops (**CLUSTER Workshops '23**), 56-57 [[pdf]](files/selsync_poster.pdf).
-	> 1. <u>Tyagi, S.</u> Scavenger: A Cloud Service for Optimizing Cost and Performance of DL Training. 2023 IEEE/ACM 23rd International Symposium on Cluster, Cloud and Internet Computing Workshops (**CCGridW '23**), 349-350 [[pdf]](files/scavenger_poster.pdf). (_Best Poster Award_)<br/>
+	> 1. _**Tyagi, S.**_, & Wang, F. OmniFed: Towards Configurable Cross-Silo Federated Learning. 2026 The Future of Computing, Collaboration Catalyst, ORNL.
+	> 1. _**Tyagi, S.**_, Cozma, A., Kotevska, O., & Wang, F. OmniFed: A Modular Framework for Configurable Federated Learning from Edge to HPC. 2025 ORNL Software and Data Expo (**OSDX '25**) [[pdf]](files/omnifed_osdx_final.pdf).
+	> 1. _**Tyagi, S.**_, & Swany, M. Accelerating Distributed ML Training via Selective Synchronization (Poster Abstract). 2023 IEEE International Conference on Cluster Computing Workshops (**CLUSTER Workshops '23**), 56-57 [[pdf]](files/selsync_poster.pdf).
+	> 1. _**Tyagi, S.**_ Scavenger: A Cloud Service for Optimizing Cost and Performance of DL Training. 2023 IEEE/ACM 23rd International Symposium on Cluster, Cloud and Internet Computing Workshops (**CCGridW '23**), 349-350 [[pdf]](files/scavenger_poster.pdf). (_**Best Poster Award**_)<br/>
 
 > - **Workshops**
-	> 1. Kotevska, 0., Carlson, M., Gao, Y., Jeanson, F., Li, Y., Lindskog, W., Naseri, M., Ryu, M., <u>Tyagi, S.</u>, Watkins, J., Wang, F., Madduri, R., & Kim, K. From Pilots to Production: Lessons in Cross-Institutional Federated Training and AI for Science. 4th Annual Trillion Parameter Workshop: Building Open AI Infrastructure, Models, and Agentic Systems for Science at the International Conference for High Performance Computing, Networking, Storage and Analysis (**SC'26 workshops**) [[link]](https://arxiv.org/pdf/2609.39803).
-	> 1. <u>Tyagi, S.</u><sup>*</sup>, Cozma, A.<sup>*</sup>, Kotevska, O., & Wang, F. OmniFed: A Modular Framework for Configurable Federated Learning from Edge to HPC. 2025 Workshop on Extreme Heterogeneity and AI Convergence in HPC at the International Conference for High Performance Computing, Networking, Storage and Analysis (**SC'25 workshops**). [\* Equal contribution] [[pdf]](files/omnifed_sc25.pdf).<br/>
+	> 1. Kotevska, 0., Carlson, M., Gao, Y., Jeanson, F., Li, Y., Lindskog, W., Naseri, M., Ryu, M., _**Tyagi, S.**_, Watkins, J., Wang, F., Madduri, R., & Kim, K. From Pilots to Production: Lessons in Cross-Institutional Federated Training and AI for Science. 4th Annual Trillion Parameter Workshop: Building Open AI Infrastructure, Models, and Agentic Systems for Science at the International Conference for High Performance Computing, Networking, Storage and Analysis (**SC'26 workshops**) [[link]](https://arxiv.org/pdf/2609.39803).
+	> 1. _**Tyagi, S.**_<sup>*</sup>, Cozma, A.<sup>*</sup>, Kotevska, O., & Wang, F. OmniFed: A Modular Framework for Configurable Federated Learning from Edge to HPC. 2025 Workshop on Extreme Heterogeneity and AI Convergence in HPC at the International Conference for High Performance Computing, Networking, Storage and Analysis (**SC'25 workshops**). [\* Equal contribution] [[pdf]](files/omnifed_sc25.pdf).<br/>
 
 > - **Conferences**
-	> 1. <u>Tyagi, S.</u>, Albahar, H., Gounley, J., Butt, R. A., & Wang, F. BASSEL: Bucket-Aware Sparse Encryption for Secure and Private Learning. 2027 IEEE International Parallel & Distributed Processing Symposium (**IPDPS '27**), *(Accpt. rate 17%)*.
-	> 1. <u>Tyagi, S.</u>, & Wang, F. Tula: Optimizing Time, Cost, and Generalization in Distributed Large-Batch Training. IEEE/ACM SIGHPC 26th International Symposium on Cluster, Cloud and Internet Computing (**CCGrid '26**), 231-242 *(Accpt. rate 25%)* [[pdf]](files/tula.pdf).
-	> 1. <u>Tyagi, S.</u>, & Swany, M. Flexible Communication for Optimal Distributed Learning over Unpredictable Networks. 2023 IEEE International Conference on Big Data (**BigData '23**), 925-935 *(Accpt. rate 17.5%)* [[pdf]](files/adopt.pdf).
-	> 1. <u>Tyagi, S.</u>, & Swany, M. Accelerating Distributed ML Training via Selective Synchronization. 2023 IEEE International Conference on Cluster Computing (**CLUSTER '23**), 1-12 *(Accpt. rate 25%)* [[pdf]](files/selsync.pdf).
-	> 1. <u>Tyagi, S.</u>, & Swany, M. GraVAC: Adaptive Compression for Communication-Efficient Distributed DL Training. 2023 IEEE 16th International Conference on Cloud Computing (**CLOUD '23**), 319-329 *(Accpt. rate 20%)* [[pdf]](files/gravac.pdf).
-	> 1. <u>Tyagi, S.</u>, & Sharma, P. Scavenger: A Cloud Service For Optimizing Cost and Performance of ML Training. 2023 IEEE/ACM 23rd International Symposium on Cluster, Cloud and Internet Computing (**CCGrid '23**), 403-413 *(Accpt. rate 21%)* [[pdf]](files/scavenger.pdf).
-	> 1. <u>Tyagi, S.</u>, & Swany, M. ScaDLES: Scalable Deep Learning over Streaming data at the Edge. 2022 IEEE International Conference on Big Data (**BigData '22**), 2113-2122 *(Accpt. rate 19.2%)* [[pdf]](files/scadles.pdf).
-	> 1. <u>Tyagi, S.</u>, & Sharma, P. Taming Resource Heterogeneity In Distributed ML Training With Dynamic Batching. 2020 IEEE International Conference on Autonomic Computing and Self-Organizing Systems (**ACSOS '20**), 188-194 *(Accpt. rate 25%)* [[pdf]](files/resource_taming.pdf).
-	> 1. Widanage, C., Li, J., <u>Tyagi, S.</u>, Teja, R., Peng, B., Kamburugamuve, S., Baum, D., Smith, D., Qiu, J., & Koskey, J. Anomaly Detection over Streaming Data: Indy500 Case Study. 2019 IEEE 12th International Conference on Cloud Computing (**CLOUD '19**), 9-16 *(Accpt. rate 20%)* [[pdf]](files/indy500.pdf).
-	> 1. Chaturvedi, S., <u>Tyagi, S.</u>, & Simmhan, Y. Collaborative Reuse of Streaming Dataflows in IoT Applications. 2017 IEEE 13th International Conference on e-Science (**e-Science '17**), 403-412 *(Accpt. rate 36%)* [[pdf]](files/collaborative_escience.pdf).<br/>
+	> 1. _**Tyagi, S.**_, Albahar, H., Gounley, J., Butt, R. A., & Wang, F. BASSEL: Bucket-Aware Sparse Encryption for Secure and Private Learning. 2027 IEEE International Parallel & Distributed Processing Symposium (**IPDPS '27**), *(Accpt. rate 17%)*.
+	> 1. _**Tyagi, S.**_, & Wang, F. Tula: Optimizing Time, Cost, and Generalization in Distributed Large-Batch Training. IEEE/ACM SIGHPC 26th International Symposium on Cluster, Cloud and Internet Computing (**CCGrid '26**), 231-242 *(Accpt. rate 25%)* [[pdf]](files/tula.pdf).
+	> 1. _**Tyagi, S.**_, & Swany, M. Flexible Communication for Optimal Distributed Learning over Unpredictable Networks. 2023 IEEE International Conference on Big Data (**BigData '23**), 925-935 *(Accpt. rate 17.5%)* [[pdf]](files/adopt.pdf).
+	> 1. _**Tyagi, S.**_, & Swany, M. Accelerating Distributed ML Training via Selective Synchronization. 2023 IEEE International Conference on Cluster Computing (**CLUSTER '23**), 1-12 *(Accpt. rate 25%)* [[pdf]](files/selsync.pdf).
+	> 1. _**Tyagi, S.**_, & Swany, M. GraVAC: Adaptive Compression for Communication-Efficient Distributed DL Training. 2023 IEEE 16th International Conference on Cloud Computing (**CLOUD '23**), 319-329 *(Accpt. rate 20%)* [[pdf]](files/gravac.pdf).
+	> 1. _**Tyagi, S.**_, & Sharma, P. Scavenger: A Cloud Service For Optimizing Cost and Performance of ML Training. 2023 IEEE/ACM 23rd International Symposium on Cluster, Cloud and Internet Computing (**CCGrid '23**), 403-413 *(Accpt. rate 21%)* [[pdf]](files/scavenger.pdf).
+	> 1. _**Tyagi, S.**_, & Swany, M. ScaDLES: Scalable Deep Learning over Streaming data at the Edge. 2022 IEEE International Conference on Big Data (**BigData '22**), 2113-2122 *(Accpt. rate 19.2%)* [[pdf]](files/scadles.pdf).
+	> 1. _**Tyagi, S.**_, & Sharma, P. Taming Resource Heterogeneity In Distributed ML Training With Dynamic Batching. 2020 IEEE International Conference on Autonomic Computing and Self-Organizing Systems (**ACSOS '20**), 188-194 *(Accpt. rate 25%)* [[pdf]](files/resource_taming.pdf).
+	> 1. Widanage, C., Li, J., _**Tyagi, S.**_, Teja, R., Peng, B., Kamburugamuve, S., Baum, D., Smith, D., Qiu, J., & Koskey, J. Anomaly Detection over Streaming Data: Indy500 Case Study. 2019 IEEE 12th International Conference on Cloud Computing (**CLOUD '19**), 9-16 *(Accpt. rate 20%)* [[pdf]](files/indy500.pdf).
+	> 1. Chaturvedi, S., _**Tyagi, S.**_, & Simmhan, Y. Collaborative Reuse of Streaming Dataflows in IoT Applications. 2017 IEEE 13th International Conference on e-Science (**e-Science '17**), 403-412 *(Accpt. rate 36%)* [[pdf]](files/collaborative_escience.pdf).<br/>
 
 > - **Journals**
-	> 1. <u>Tyagi, S.</u>, & Sharma, P. _OmniLearn_: A Framework for Distributed Deep Learning over Heterogeneous Clusters. IEEE Transactions on Parallel and Distributed Systems (**TPDS '25**) *(IF 5.6)* [[pdf]](files/omnilearn.pdf).
-	> 1. Chaturvedi, S., <u>Tyagi, S.</u>, & Simmhan, Y.L. (2019). Cost-Effective Sharing of Streaming Dataflows for IoT Applications. IEEE Transactions on Cloud Computing (**TCC '19**), 9, 1391-1407 *(IF 5.3)* [[pdf]](files/cost_effective_dataflows.pdf).<br/>
+	> 1. _**Tyagi, S.**_, & Sharma, P. _OmniLearn_: A Framework for Distributed Deep Learning over Heterogeneous Clusters. IEEE Transactions on Parallel and Distributed Systems (**TPDS '25**) *(IF 5.6)* [[pdf]](files/omnilearn.pdf).
+	> 1. Chaturvedi, S., _**Tyagi, S.**_, & Simmhan, Y.L. (2019). Cost-Effective Sharing of Streaming Dataflows for IoT Applications. IEEE Transactions on Cloud Computing (**TCC '19**), 9, 1391-1407 *(IF 5.3)* [[pdf]](files/cost_effective_dataflows.pdf).<br/>
 
 ---
 
 > ## Services
 - **_2024_**: Reviewer/Sub-reviewer for IEEE Cluster, Journal of Parallel and Distributed Computing (JPDC), USENIX Operating Systems Design and Principles (OSDI) and USENIX Annual Technical Conference (ATC) (Artifact evaluation committee).
 - **_2025_**: Reviewer/Sub-reviewer/Program committee for International Joint Conference on Neural Networks (IJCNN), Euro-Par, USENIX Operating Systems Design and Principles (OSDI) (Artifact evaluation committee), Journal of Systems Architecture (JSA), IEEE eScience, Elsevier Neurocomputing, Journal of Systems Research (JSys) Artifact evaluation board, AI4S workshop @Supercomputing (SC25), International Parallel & Distributed Processing Symposium (IPDPS).
-- **_2026_**: Reviewer/Sub-reviewer/Program committee for SC26 (Data Analytics, Visualization, & Storage track), Journal of Parallel and Distributed Computing (JPDC), Journal of Systems Research (JSys) Artifact evaluation board, IEEE eScience, IEEE International Parallel & Distributed Processing Symposium (IPDPS), Workshop organizer [FPAI-HPC’26](https://hpcfl.github.io/Cluster26/) @IEEE Cluster'26.
+- **_2026_**: Reviewer/Sub-reviewer/Program committee for SC26 (Data Analytics, Visualization, & Storage track), Journal of Parallel and Distributed Computing (JPDC), Journal of Systems Research (JSys) Artifact evaluation board, IEEE eScience, IEEE International Parallel & Distributed Processing Symposium (IPDPS), Workshop organizer [FPAI-HPC’26](https://hpcfl.github.io/Cluster26/) at IEEE Cluster'26.
 - **_2027_**: Reviewer/Sub-reviewer/Program committee for IEEE International Parallel & Distributed Processing Symposium (IPDPS), IEEE Transactions on Parallel and Distributed Systems (TPDS), Elsevier Journal of Systems Architecture (JSA).
 
 ---
