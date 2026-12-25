@@ -19,7 +19,7 @@ body {
 body.dark-mode {
   background-color: var(--bg-color-dark);
   color: var(--text-color-dark);
-  --link-color: #ae001a;
+  --link-color: #ff5252;
 }
 
 .container {
