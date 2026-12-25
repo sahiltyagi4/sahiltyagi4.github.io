@@ -44,7 +44,7 @@ title: <span class="site-title">Dr. Sahil Tyagi</span>
 }
 .news-window p, .news-window li { margin: 0 0 0.5rem 0; }
 .news-window ul { padding-left: 1rem; margin: 0; }
-body.dark-mode .news-window { background: #2e1915; }
+body.dark-mode .news-window { background: #494947; }
 </style>
 
 <!-- "markdown=1" lets kramdown render inner markdown -->
