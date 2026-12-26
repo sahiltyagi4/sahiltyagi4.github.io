@@ -100,7 +100,7 @@ body.dark-mode .news-window { background: #494947; }
 
 ---
 
-> ## Dev skills {#skills}
+> ## Technical skills {#skills}
 
 <!-- * _Programming_: Python, Shell scripting, Java, Scala, R, MATLAB, SQL-->
 > * _Distributed computing_: Hadoop, Spark, Storm, Kafka, ZeroMQ, Ray, Docker, OpenShift
